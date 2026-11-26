@@ -104,7 +104,7 @@ A high-performance, fully responsive personal portfolio and career site built wi
 
 ### Prerequisites
 
-**Node.js v22.12.0 or higher** is required.
+**Node.js v22.23.4 or higher** is required (Astro 7.4.7+ raises the minimum from 22.12.0).
 
 ### Local Development
 

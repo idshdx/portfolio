@@ -19,7 +19,7 @@
     "@iconify-json/skill-icons": "^1.2.4",
     "@iconify-json/vscode-icons": "^1.2.73",
     "@tailwindcss/vite": "^4.3.3",
-    "astro": "^7.3.8",
+    "astro": "^7.4.13",
     "astro-icon": "^1.1.5",
     "tailwindcss": "^4.3.3",
     "typescript": "^6.0.3"
